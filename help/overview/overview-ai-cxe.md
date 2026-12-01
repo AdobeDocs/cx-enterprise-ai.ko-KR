@@ -16,14 +16,16 @@ role_v2:
     internal-label: Admin
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: b3dc06bee6033c99b8c850e32e0f603be1fb49ed
+source-git-commit: 3ec1855f07f9e291fc7925059dec0d4a8ba5f3b0
 workflow-type: tm+mt
-source-wordcount: '500'
-ht-degree: 5%
+source-wordcount: '561'
+ht-degree: 6%
 ---
 # CX Enterprise의 AI 소개
 
-Adobe CX Enterprise 애플리케이션은 두 가지 상호 보완적인 방식으로 AI를 사용합니다. 콘텐츠를 직접 만들거나 답변을 얻으라는 메시지를 보내는 **생성 AI** 및 감독을 통해 사용자를 대신하여 다단계 작업을 계획하고 수행하는 **아젠틱 AI**. 다음 항목에서는 CX Enterprise에서 각 종류의 AI를 사용할 수 있는 위치를 광범위하게 설명합니다.
+[!DNL CX Enterprise Coworker]은(는) 고객 경험 및 마케팅 작업을 위한 Adobe의 중요한 팀 동료입니다. 목표를 설명하고 동료는 사용자의 감독 하에 Adobe 애플리케이션 전반에서 작업을 계획, 실행 및 검증합니다. Coworker는 CX Enterprise에서 사용할 수 있는 동일한 두 가지 형식의 AI를 기반으로 구축됩니다. 즉, 콘텐츠를 직접 만들거나 답변을 얻을 수 있는 **생성 AI**&#x200B;와 다단계 작업을 계획하고 수행하는 **agentic AI**&#x200B;이 있으며 이를 대체하기 보다는 라이선스가 부여된 애플리케이션에서 사용할 수 있는 전문 Experience Platform 에이전트를 조정합니다.
+
+다음 항목에서는 현재 CX Enterprise에서 생성 및 agentic AI를 사용할 수 있는 위치와 Coworker, AI Assistant 및 Experience Platform Agent의 관계를 설명합니다.
 
 ## 이 섹션에서 다루는 내용
 
@@ -52,4 +54,4 @@ AI Assistant 및 Experience Platform 에이전트는 샌드박스별 데이터 �
 1. 사용이 비용으로 변환되는 방식을 이해하려면 **AI 크레딧 소비**&#x200B;를 읽어 보십시오. 이를 통해 금융 및 조달에서 기대치를 설정할 수 있습니다.
 1. 거버넌스 팀에 대한 **Agentic AI 모니터링** 대시보드 권한을 설정하여 첫 날부터 채택 및 사용을 볼 수 있도록 합니다.
 1. 팀이 게시하는 AI 생성 콘텐츠에 자동으로 적용되는 공개 내용을 이해하려면 **생성 AI 콘텐츠 투명도**&#x200B;를 읽어 보십시오.
-1. Adobe 관리자와 협력하여 위의 **시작하기 전에** 액세스 요구 사항을 완료한 다음, AI Assistant, Agent Orchestrator 및 CX Enterprise Coworker에 대한 실습 지침을 위해 사용자에게 CX Enterprise 애플리케이션의 [AI](../home.md)를 안내합니다.
+1. Adobe 관리자와 협력하여 위의 **시작하기 전에** 액세스 요구 사항을 완료한 다음, AI Assistant, Agent Orchestrator 및 CX Enterprise에 대한 실습 지침을 위해 [CX Enterprise 애플리케이션의 AI](../home.md)를 가리킵니다[Coworker](https://experienceleague.adobe.com/ko/docs/coworker/content/home).
