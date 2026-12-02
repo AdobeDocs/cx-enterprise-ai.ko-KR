@@ -16,14 +16,14 @@ role_v2:
     internal-label: Admin
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 3ec1855f07f9e291fc7925059dec0d4a8ba5f3b0
+source-git-commit: 3d7d953c7a214bdfcf8fab3f81bf9fa2502dae55
 workflow-type: tm+mt
-source-wordcount: '561'
+source-wordcount: '576'
 ht-degree: 6%
 ---
 # CX Enterprise의 AI 소개
 
-[!DNL CX Enterprise Coworker]은(는) 고객 경험 및 마케팅 작업을 위한 Adobe의 중요한 팀 동료입니다. 목표를 설명하고 동료는 사용자의 감독 하에 Adobe 애플리케이션 전반에서 작업을 계획, 실행 및 검증합니다. Coworker는 CX Enterprise에서 사용할 수 있는 동일한 두 가지 형식의 AI를 기반으로 구축됩니다. 즉, 콘텐츠를 직접 만들거나 답변을 얻을 수 있는 **생성 AI**&#x200B;와 다단계 작업을 계획하고 수행하는 **agentic AI**&#x200B;이 있으며 이를 대체하기 보다는 라이선스가 부여된 애플리케이션에서 사용할 수 있는 전문 Experience Platform 에이전트를 조정합니다.
+[!DNL CX Enterprise Coworker]은(는) 고객 경험 및 마케팅 작업을 위한 Adobe의 중요한 팀 동료입니다. 목표를 설명하고 동료는 사용자의 감독 하에 Adobe 애플리케이션 전반에서 작업을 계획, 실행 및 검증합니다. Coworker의 오케스트레이션 엔진은 Adobe Experience Platform Agent Orchestrator의 발전된 제품이며 사용 허가된 애플리케이션에서 이미 사용 가능한 전문 Experience Platform 에이전트를 대체하기 보다는 함께 작동합니다. Adobe CX Enterprise 애플리케이션은 두 가지 상호 보완적인 방식으로 AI를 사용합니다. 콘텐츠를 직접 만들거나 답변을 얻으라는 메시지를 보내는 **생성 AI** 및 감독을 통해 사용자를 대신하여 다단계 작업을 계획하고 수행하는 **아젠틱 AI**.
 
 다음 항목에서는 현재 CX Enterprise에서 생성 및 agentic AI를 사용할 수 있는 위치와 Coworker, AI Assistant 및 Experience Platform Agent의 관계를 설명합니다.
 
