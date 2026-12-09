@@ -23,7 +23,7 @@ API 호출을 작성하거나 제품 화면을 탐색하지 않고도 Adobe Real
 >
 >[!DNL Real-Time CDP] MCP Beta은 2027년 1월 31일에 종료됩니다. 이 날짜 이후에는 더 이상 MCP 클라이언트를 Beta 서버에 연결할 수 없습니다.
 >
->[!DNL Real-Time CDP]을(를) 계속 사용하려면 [AI 플랫폼용 Adobe CX Enterprise Coworker](https://experienceleague.adobe.com/en/docs/coworker/content/ai-platforms){target="_blank"}을(를) 사용하십시오.
+>[!DNL Real-Time CDP]을(를) 계속 사용하려면 [AI 플랫폼용 Adobe CX Enterprise Coworker](https://experienceleague.adobe.com/ko/docs/coworker/content/ai-platforms){target="_blank"}을(를) 사용하십시오.
 >[!DNL Claude], [!DNL ChatGPT] 또는 [!DNL Microsoft Copilot]에 대한 필수 구성 요소 및 설치 지침을 검토하십시오.
 
 >[!AVAILABILITY]
@@ -87,7 +87,7 @@ Real-Time CDP MCP 서버는 **모니터링 및 분류**&#x200B;용으로 설계�
 
 [!DNL Real-Time CDP] MCP Beta은 2027년 1월 31일에 종료됩니다. 이러한 연결 지침은 Beta 액세스 권한이 이미 있는 조직에 적용됩니다.
 
-[!DNL Real-Time CDP]을(를) 사용하여 계속 작업하려면 [Coworker 필수 구성 요소 및 설정 지침](https://experienceleague.adobe.com/en/docs/coworker/content/ai-platforms){target="_blank"}을 검토하십시오.
+[!DNL Real-Time CDP]을(를) 사용하여 계속 작업하려면 [Coworker 필수 구성 요소 및 설정 지침](https://experienceleague.adobe.com/ko/docs/coworker/content/ai-platforms){target="_blank"}을 검토하십시오.
 
 ## 사전 요구 사항 {#mcp-prerequisites}
 
@@ -265,7 +265,7 @@ Real-Time CDP MCP 서버는 [!DNL Claude], [!DNL ChatGPT], [!DNL Claude Code], [
 
 +++액세스 권한을 어떻게 얻습니까?
 
-[!DNL Real-Time CDP]을(를) 계속 사용하려면 [AI 플랫폼용 Adobe CX Enterprise Coworker](https://experienceleague.adobe.com/en/docs/coworker/content/ai-platforms){target="_blank"}을(를) 사용하십시오. 사전 요구 사항 및 설정 지침을 검토하십시오. MCP Beta은 2027년 1월 31일에 종료됩니다.
+[!DNL Real-Time CDP]을(를) 계속 사용하려면 [AI 플랫폼용 Adobe CX Enterprise Coworker](https://experienceleague.adobe.com/ko/docs/coworker/content/ai-platforms){target="_blank"}을(를) 사용하십시오. 사전 요구 사항 및 설정 지침을 검토하십시오. MCP Beta은 2027년 1월 31일에 종료됩니다.
 +++
 
 +++인증은 어떻게 작동합니까?
