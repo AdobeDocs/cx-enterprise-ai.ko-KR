@@ -8,22 +8,27 @@ badge: label="Beta" type="Informative"
 role: User, Developer
 level: Beginner, Intermediate
 hide: true
-hidefromtoc: true
+hidefromtoc: yes
 index: false
-source-git-commit: 30f4d593bdec8cb45d10c4c49fac3dce16e8ca03
+source-git-commit: 34af113a5405888db1aa17642cc3771dc3faed90
 workflow-type: tm+mt
-source-wordcount: '2634'
+source-wordcount: '2288'
 ht-degree: 0%
-
 ---
-
 # Real-Time CDP MCP(Beta) {#rtcdp-mcp}
 
 API 호출을 작성하거나 제품 화면을 탐색하지 않고도 Adobe Real-Time CDP MCP 통합을 사용하여 일반 언어 프롬프트를 사용하여 대상, 대상 및 활성화 상태를 쿼리할 수 있습니다. 이 통합은 Adobe Real-Time CDP 및 Adobe Real-Time CDP B2B edition 고객 모두에게 제공되며, MCP 호환 클라이언트에서 지원되는 Real-Time CDP 데이터 및 워크플로를 검사할 수 있는 대화형 방법을 제공합니다. 통합 작동 방법, 통합 기능으로 수행할 수 있는 작업 및 시작 방법을 알아보려면 이 안내서를 참조하십시오.
 
+>[!IMPORTANT]
+>
+>[!DNL Real-Time CDP] MCP Beta은 2027년 1월 31일에 종료됩니다. 이 날짜 이후에는 더 이상 MCP 클라이언트를 Beta 서버에 연결할 수 없습니다.
+>
+>[!DNL Real-Time CDP]을(를) 계속 사용하려면 [AI 플랫폼용 Adobe CX Enterprise Coworker](https://experienceleague.adobe.com/en/docs/coworker/content/ai-platforms){target="_blank"}을(를) 사용하십시오.
+>[!DNL Claude], [!DNL ChatGPT] 또는 [!DNL Microsoft Copilot]에 대한 필수 구성 요소 및 설치 지침을 검토하십시오.
+
 >[!AVAILABILITY]
 >
->Real-Time CDP MCP는 Beta에 있습니다. 기능 및 설명서는 변경될 수 있습니다. Real-Time CDP MCP 서버는 사용자가 지원되는 MCP 클라이언트 및 앱 플랫폼(예: [!DNL Claude], [!DNL ChatGPT], [!DNL Claude Code], [!DNL Codex], [!DNL Cursor] 또는 [!DNL VS Code])에서 설치하고 구성하는 **원격 HTTP 전송 서버**(으)로 배포됩니다. 인증은 **브라우저 기반 로그인 흐름**&#x200B;을 통해 처리됩니다. — 클라이언트가 처음 서버에 연결되면 기본 브라우저가 열리고 Adobe 자격 증명으로 로그인하고 액세스 권한을 부여할 수 있습니다. 이 Beta 프로그램에 액세스하려면 Adobe 담당자에게 문의하십시오.
+>[!DNL Real-Time CDP] MCP는 2027년 1월 31일까지 Beta에 있습니다. 기능 및 설명서는 변경될 수 있습니다. Beta 서버에 이미 액세스할 수 있는 경우에만 이 지침을 사용하십시오. 원격 HTTP 전송을 통해 연결하고 브라우저에서 Adobe 자격 증명으로 로그인합니다.
 
 ## Beta, 보안 및 법적 고지 사항 {#mcp-notices}
 
@@ -53,29 +58,6 @@ Real-Time CDP MCP 서버는 **읽기 전용** 모니터링 및 분류 표면입�
 >
 >현재 Beta의 모든 도구는 **읽기 전용**&#x200B;입니다. 대상, 대상 또는 데이터 흐름을 만들거나, 활성화하거나, 업데이트하거나, 삭제하는 등의 쓰기 작업은 지원되지 않습니다.
 
-Beta 릴리스에는 다음 18개의 도구가 포함되어 있습니다.
-
-| 도구 | 설명 |
-| --- | --- |
-| `search_audiences` | 이름, 엔티티 유형, 라이프사이클 상태, ID 네임스페이스 또는 원본별로 대상을 나열하고 조회합니다. |
-| `preview_audience_membership` | 대상자로 저장하기 전에 PQL 또는 SDD 세그먼트 표현식의 크기를 예측합니다. |
-| `inspect_audience_evaluation_jobs` | 세그먼트 평가 작업 레코드를 검색하여 일괄 처리 대상이 새로 고침되지 않는 이유를 진단하거나 최근 평가 내역을 확인합니다. |
-| `inspect_audience_export_jobs` | 대상자 내보내기 작업 레코드를 검색하여 내보내기가 완료되었는지 확인하거나 실패 세부 정보를 표시합니다. |
-| `search_destination_connectors` | 플랫폼에서 사용할 수 있는 대상 커넥터 유형을 나열합니다(예: [!DNL Amazon S3], [!DNL Google Ads], [!DNL Salesforce] CRM). |
-| `search_destination_accounts` | 인증된 대상 계정 나열 — 대상 커넥터 유형의 구성된 인스턴스. |
-| `search_destination_input_connections` | 대상 흐름의 Experience Platform 측 입력 검색 - 내보내는 대상 또는 데이터 세트. |
-| `search_destination_output_connections` | 대상 흐름의 외부 끝점(대상 경로, 파일 형식 및 게재 구성)을 검색합니다. |
-| `search_destination_flows` | 상태, 매핑 및 일정을 포함하여 구성된 대상 활성화 플로우를 나열하고 검사합니다. |
-| `inspect_flow_runs` | 소스 및 대상 플로우(실행당 상태, 타이밍, 레코드 카운트 및 실패 세부 정보)에 대한 실행 내역을 검색합니다. |
-| `search_source_connectors` | 플랫폼에서 사용할 수 있는 소스 커넥터 유형을 나열합니다. |
-| `search_source_accounts` | 인증된 소스 계정 나열 — 소스 커넥터 유형의 구성된 인스턴스. |
-| `search_source_input_connections` | 계정에서 가져오는 소스 흐름의 데이터 선택 레이어를 검색합니다. |
-| `search_source_output_connections` | 수집된 데이터가 저장되는 소스 흐름의 Experience Platform 데이터 세트 대상을 검색합니다. |
-| `search_source_flows` | 상태, 매핑 및 일정을 포함하여 구성된 소스 수집 파이프라인을 나열하고 검사합니다. |
-| `search_identity_namespaces` | 샌드박스의 ID 네임스페이스 정의 나열 - Adobe 표준 및 사용자 정의 네임스페이스. |
-| `search_merge_policies` | 프로필 조각에서 실시간 고객 프로필을 조합하는 방법을 제어하는 병합 정책 레코드를 나열합니다. |
-| `search_organizations` | 인증된 사용자가 액세스할 수 있는 Adobe 조직을 나열합니다. |
-
 ## 사용 사례 {#mcp-use-cases}
 
 Real-Time CDP MCP 서버는 **모니터링 및 분류**&#x200B;용으로 설계되었습니다. 서버는 이름이 아닌 ID로 작동하므로 일반적인 워크플로는 목록으로 시작합니다. Claude에게 사용 가능한 항목을 보여 달라고 요청하고, 원하는 항목을 선택한 다음, 반환된 ID를 사용하여 후속 질문을 합니다.
@@ -101,28 +83,18 @@ Real-Time CDP MCP 서버는 **모니터링 및 분류**&#x200B;용으로 설계�
 | **병합 정책 나열** | &quot;내 병합 정책을 나열하고 기본 병합 정책을 표시합니다.&quot; |
 | **조직 ID 찾기** | &quot;액세스 권한이 있는 Adobe 조직을 나열합니다.&quot; |
 
-## 액세스 및 지원 {#mcp-access}
+## Beta 가용성 {#mcp-access}
 
->[!AVAILABILITY]
->
->Real-Time CDP MCP 서버는 Beta에 있으며 셀프 서비스 등록을 위해 열려 있지 않습니다. 액세스는 초대를 통해서만 가능하며 연결하기 전에 Adobe 조직을 명시적으로 허용 목록에추가된으로 설정해야 합니다.
+[!DNL Real-Time CDP] MCP Beta은 2027년 1월 31일에 종료됩니다. 이러한 연결 지침은 Beta 액세스 권한이 이미 있는 조직에 적용됩니다.
 
-액세스 권한을 요청하려면:
-
-1. Adobe 계정 담당자(고객 성공 관리자, 기술 계정 관리자 또는 계정 담당자)에게 연락하여 Real-Time CDP MCP Beta 프로그램에 대한 관심을 표현하십시오.
-2. Adobe 담당자는 제품 팀과 협력하여 자격을 평가하고 조직 ID를 활성화합니다.
-3. 활성화하면 Adobe 담당자가 액세스를 확인하고 추가 온보딩 자료를 제공합니다.
-
->[!NOTE]
->
->명시적으로 활성화한 조직만 Real-Time CDP MCP 서버에 연결할 수 있습니다. 활성화하기 전에 연결을 시도하면 인증 오류가 발생합니다.
+[!DNL Real-Time CDP]을(를) 사용하여 계속 작업하려면 [Coworker 필수 구성 요소 및 설정 지침](https://experienceleague.adobe.com/en/docs/coworker/content/ai-platforms){target="_blank"}을 검토하십시오.
 
 ## 사전 요구 사항 {#mcp-prerequisites}
 
 Real-Time CDP MCP 서버를 MCP 클라이언트에 연결하기 전에 다음 사항을 확인하십시오.
 
 * 활성 Real-Time CDP 라이선스가 있습니다.
-* Adobe 담당자가 Adobe 조직에 Beta 프로그램을 사용하도록 설정했습니다([액세스 및 사용](#mcp-access) 참조).
+* 이미 [!DNL Real-Time CDP] MCP Beta에 액세스할 수 있습니다([Beta 가용성](#mcp-access) 참조).
 * 지원되는 MCP 클라이언트(예: [!DNL Claude], [!DNL ChatGPT], [!DNL Claude Code], [!DNL Codex], [!DNL Cursor] 또는 [!DNL VS Code])에 액세스할 수 있습니다.
 * 조회할 조직 ID와 샌드박스의 이름이 있습니다.
 * Adobe Experience Platform에서 대상자, 대상 및 흐름 서비스 엔티티를 보는 데 필요한 권한이 있습니다.
@@ -293,7 +265,7 @@ Real-Time CDP MCP 서버는 [!DNL Claude], [!DNL ChatGPT], [!DNL Claude Code], [
 
 +++액세스 권한을 어떻게 얻습니까?
 
-Beta 중에만 초대를 통해 액세스할 수 있습니다. 등록을 요청하려면 Adobe 계정 담당자(고객 성공 관리자, 기술 계정 관리자 또는 계정 담당자)에게 문의하십시오. Adobe 담당자는 조직을 활성화하기 위해 제품 팀과 조정합니다. 자세한 내용은 [액세스 및 사용](#mcp-access)을 참조하세요.
+[!DNL Real-Time CDP]을(를) 계속 사용하려면 [AI 플랫폼용 Adobe CX Enterprise Coworker](https://experienceleague.adobe.com/en/docs/coworker/content/ai-platforms){target="_blank"}을(를) 사용하십시오. 사전 요구 사항 및 설정 지침을 검토하십시오. MCP Beta은 2027년 1월 31일에 종료됩니다.
 +++
 
 +++인증은 어떻게 작동합니까?
