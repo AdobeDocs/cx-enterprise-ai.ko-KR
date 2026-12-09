@@ -25,9 +25,9 @@ topic_v2:
     internal-label: Insights
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 9dab42a742d258dd7d3dea3ae555a6f8b3ecac9b
+source-git-commit: 4d94fdf16646e0f79084447c53448358b788d461
 workflow-type: tm+mt
-source-wordcount: '800'
+source-wordcount: '797'
 ht-degree: 4%
 ---
 # CX Enterprise 애플리케이션의 AI
@@ -72,7 +72,6 @@ ht-degree: 4%
 이 안내서에는 다음 Experience Platform 에이전트가 설명되어 있습니다.
 
 - [Audience 에이전트](./agents/audience.md)
-- [Data Insights Agent](./agents/cja-data-insights-agent.md)
 - [Experimentation Agent](./agents/agent-experiment.md)
 - [필드 검색 에이전트](./agents/field-discovery-agent.md)
 - [Journey Agent](./agents/ajo-agent.md)
