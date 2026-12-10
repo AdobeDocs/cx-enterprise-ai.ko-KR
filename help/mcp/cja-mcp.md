@@ -2,10 +2,10 @@
 title: CX Coworker 게이트웨이의 Customer Journey Analytics 도구
 description: Adobe CX Coworker Gateway를 통해 사용할 수 있는 Adobe Customer Journey Analytics 도구에 대해 알아봅니다.
 hide: true
-source-git-commit: 1f9534bea8653a8dcf4dc89f5f7f2702477b6c97
+source-git-commit: 4058fa403acb42789b94bd6fd8625a198b0b32cf
 workflow-type: tm+mt
-source-wordcount: '673'
-ht-degree: 3%
+source-wordcount: '670'
+ht-degree: 4%
 ---
 
 # Adobe CX Coworker Gateway의 Customer Journey Analytics 도구 {#cja-mcp}
@@ -28,7 +28,7 @@ Customer Journey Analytics 도구는 MCP 클라이언트에서 관리 분석 워
 
 >[!IMPORTANT]
 >
->읽기 전용 [Real-Time CDP](rtcdp-mcp.md), [Experience Platform](aep-mcp.md) 및 [Journey Optimizer](ajo-mcp.md) 제품 도구와 달리 Customer Journey Analytics 도구에는 쓰기 작업이 포함됩니다. 세그먼트, 계산된 지표, 날짜 범위, 프로젝트 및 대상을 만들고 업데이트할 수 있습니다. MCP에서 시작한 모든 변경 사항을 신뢰하기 전에 검토하고 확인합니다.
+>읽기 전용 [!DNL Real-Time CDP], [Experience Platform](aep-mcp.md) 및 [Journey Optimizer](ajo-mcp.md) 제품 도구와 달리 Customer Journey Analytics 도구에는 쓰기 작업이 포함됩니다. 세그먼트, 계산된 지표, 날짜 범위, 프로젝트 및 대상을 만들고 업데이트할 수 있습니다. MCP에서 시작한 모든 변경 사항을 신뢰하기 전에 검토하고 확인합니다.
 
 ## 사용 가능한 도구 {#mcp-tools}
 
@@ -83,11 +83,11 @@ Customer Journey Analytics 도구는 MCP 클라이언트에서 관리 분석 워
 
 **개요**
 
->[!VIDEO](https://video.tv.adobe.com/v/3486321/?captions=kor&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3486313/?learn=on&enablevpops)
 
 **작업 중**
 
->[!VIDEO](https://video.tv.adobe.com/v/3486332/?captions=kor&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3486314/?learn=on&enablevpops)
 
 ## 추가 정보 {#mcp-more}
 
