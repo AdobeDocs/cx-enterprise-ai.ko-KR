@@ -5,9 +5,9 @@ user-guide-description: 실용적인 설명서, 구현 지침 및 참조 자료�
 description: CX Enterprise의 AI 도구에 대해 알아봅니다. CX Enterprise에서 AI를 사용하여 제품 지식을 향상시키고 운영 통찰력을 얻으십시오.
 role: Admin,User,Developer,Leader
 dummy: true
-source-git-commit: 4d94fdf16646e0f79084447c53448358b788d461
+source-git-commit: 4058fa403acb42789b94bd6fd8625a198b0b32cf
 workflow-type: tm+mt
-source-wordcount: '219'
+source-wordcount: '215'
 ht-degree: 21%
 ---
 
@@ -50,7 +50,6 @@ ht-degree: 21%
     - {hide-from-toc}[CX Coworker 게이트웨이 설치](./mcp/install.md)
     - {hide-from-toc}[CX Coworker 게이트웨이의 세션 컨텍스트 도구](./mcp/context-tools.md)
   - 제품 도구 {#mcp-product-tools}
-    - {hide-from-toc}[Real-Time CDP 도구](./mcp/rtcdp-mcp.md)
     - {hide-from-toc}[Experience Platform 도구](./mcp/aep-mcp.md)
     - {hide-from-toc}[Journey Optimizer 도구](./mcp/ajo-mcp.md)
     - {hide-from-toc}[Customer Journey Analytics 도구](./mcp/cja-mcp.md)

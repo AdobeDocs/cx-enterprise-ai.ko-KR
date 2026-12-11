@@ -2,14 +2,14 @@
 title: Adobe CX Coworker 게이트웨이 개요
 description: Adobe CX Coworker Gateway는 Adobe CX Enterprise용 통합 MCP로, MCP 클라이언트에게 지원되는 제품 도구에 대한 단일 연결을 제공합니다.
 hide: true
-source-git-commit: 1f9534bea8653a8dcf4dc89f5f7f2702477b6c97
+source-git-commit: 4058fa403acb42789b94bd6fd8625a198b0b32cf
 workflow-type: tm+mt
-source-wordcount: '469'
+source-wordcount: '451'
 ht-degree: 3%
 ---
 # Adobe CX Coworker 게이트웨이 {#mcp-overview}
 
-Adobe CX Coworker Gateway는 Adobe CX Enterprise용 MCP(Unified Model Context Protocol)입니다. 하나의 연결로 MCP 호환 클라이언트는 조직 및 계정이 사용할 수 있는 Adobe 제품 도구에 액세스할 수 있습니다.
+Adobe CX Coworker Gateway는 Adobe CX Enterprise용 통합 MCP(Model Context Protocol)입니다. 하나의 연결로 MCP 호환 클라이언트는 조직 및 계정이 사용할 수 있는 Adobe 제품 도구에 액세스할 수 있습니다.
 
 >[!IMPORTANT]
 >
@@ -38,7 +38,6 @@ CX Coworker Gateway는 CX Coworker Gateway 제품 도구에 대한 관리 끝점
 
 | 제품 도구 | 엔드포인트를 통해 노출되는 항목 | 가용성 | 설명서 |
 | ------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------ | ------------ | -------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Real-Time CDP** | 대상, 대상, 소스, ID 네임스페이스 및 활성화 상태(읽기 전용) | Beta | [Real-Time CDP 도구](rtcdp-mcp.md) |
 | **Experience Platform** | 스키마, 데이터 세트, 데이터 거버넌스, 쿼리 서비스, 감사 이벤트, 가시성 지표 및 샌드박스 상태 검사 평가(읽기 전용) | Beta | [Experience Platform 도구](aep-mcp.md) |
 | **Journey Optimizer** | 캠페인, 여정 및 채널 구성(읽기 전용), 콘텐츠 템플릿, 조각, 랜딩 페이지 및 인라인 메시지 콘텐츠(읽기 및 쓰기) | Beta | [Journey Optimizer 도구](ajo-mcp.md) |
 | **Customer Journey Analytics** | 데이터 보기, 차원, 지표, 보고서, 세그먼트, 날짜 범위, 프로젝트 및 대상(읽기 및 쓰기) | 사용 가능 | [Customer Journey Analytics 도구](cja-mcp.md) |
@@ -54,7 +53,7 @@ CX Coworker Gateway는 CX Coworker Gateway 제품 도구에 대한 관리 끝점
 
 ## 시작하기 {#mcp-get-started}
 
-1. [CX Coworker 게이트웨이 도구 액세스](access.md)를 검토하여 제품의 가용성, 사용 여부 및 사용 권한을 확인하십시오.
-2. [CX Coworker Gateway용 Adobe 설치](install.md)를 따라 MCP 클라이언트를 끝점에 연결합니다.
+1. [CX Coworker 게이트웨이 도구에 액세스](access.md)를 검토하여 제품의 가용성, 사용 여부 및 사용 권한을 확인하십시오.
+2. [CX Coworker 게이트웨이용 Adobe 설치](install.md)를 따라 MCP 클라이언트를 끝점에 연결합니다.
 3. 사용하려는 각 제품 도구에 대한 제품 페이지를 검토하십시오.
 
