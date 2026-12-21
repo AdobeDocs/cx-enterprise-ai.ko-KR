@@ -5,9 +5,9 @@ user-guide-description: 실용적인 설명서, 구현 지침 및 참조 자료�
 description: CX Enterprise의 AI 도구에 대해 알아봅니다. CX Enterprise에서 AI를 사용하여 제품 지식을 향상시키고 운영 통찰력을 얻으십시오.
 role: Admin,User,Developer,Leader
 dummy: true
-source-git-commit: 42ebec1030b1b39bee8c9034ef3aae00c6ddf69b
+source-git-commit: 2b5555458ed26c91138e264161038793510ac3a2
 workflow-type: tm+mt
-source-wordcount: '218'
+source-wordcount: '215'
 ht-degree: 21%
 ---
 
@@ -36,7 +36,6 @@ ht-degree: 21%
   - [필드 검색 에이전트](./agents/field-discovery-agent.md)
   - [Journey Agent](./agents/ajo-agent.md)
   - [제품 지원 에이전트](./agents/product-support.md)
-  - [SQL 데이터 준비](./agents/sql-data-prep.md)
   - [Adobe Marketing Agent for Microsoft 365 Copilot](./agents/ama-ms.md)
   - [알림 에이전트](./agents/notifications.md)
   - [동료 재판](./agents/trial.md)
