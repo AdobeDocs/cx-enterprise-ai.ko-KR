@@ -62,4 +62,4 @@ ht-degree: 0%
 >
 >Journey Agent은 더 이상 사용되지 않으며 Adobe CX Enterprise Coworker으로 대체되었습니다. 이 페이지는 더 이상 유지 관리되지 않습니다.
 
-자연어를 사용하여 Adobe Journey Optimizer에서 여정을 만들고, 분석하고, 최적화하려면 대신 [Journey Optimizer의 Coworker](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/coworker/coworker){target="_blank"} 설명서를 참조하십시오. 동료 채팅 인터페이스를 살펴보려면 [동료 채팅 UI 안내서](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide){target="_blank"}를 참조하세요.
+자연어를 사용하여 Adobe Journey Optimizer에서 여정을 만들고, 분석하고, 최적화하려면 대신 [Journey Optimizer의 Coworker](https://experienceleague.adobe.com/ko/docs/journey-optimizer/using/coworker/coworker){target="_blank"} 설명서를 참조하십시오. 동료 채팅 인터페이스를 살펴보려면 [동료 채팅 UI 안내서](https://experienceleague.adobe.com/ko/docs/coworker/content/chat/ui-guide){target="_blank"}를 참조하세요.
