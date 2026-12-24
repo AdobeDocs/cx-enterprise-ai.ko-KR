@@ -5,9 +5,9 @@ user-guide-description: 실용적인 설명서, 구현 지침 및 참조 자료�
 description: CX Enterprise의 AI 도구에 대해 알아봅니다. CX Enterprise에서 AI를 사용하여 제품 지식을 향상시키고 운영 통찰력을 얻으십시오.
 role: Admin,User,Developer,Leader
 dummy: true
-source-git-commit: 2b5555458ed26c91138e264161038793510ac3a2
+source-git-commit: 85d8985cddbfadf6a215f4d1f00ca44fcbe22dfb
 workflow-type: tm+mt
-source-wordcount: '215'
+source-wordcount: '216'
 ht-degree: 21%
 ---
 
@@ -31,7 +31,7 @@ ht-degree: 21%
   - [Agent Orchestrator](./agents/agent-orchestrator.md)
   - [Audience 에이전트](./agents/audience.md)
   - [Data Insights Agent](./agents/cja-data-insights-agent.md)
-  - [데이터 관리 에이전트](./agents/data-management.md)
+  - [데이터 관리 에이전트 기술](./agents/data-management.md)
   - [실험 에이전트](./agents/agent-experiment.md)
   - [필드 검색 에이전트](./agents/field-discovery-agent.md)
   - [Journey Agent](./agents/ajo-agent.md)
